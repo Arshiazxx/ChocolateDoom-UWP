@@ -1,0 +1,16 @@
+# Opus codec reference implementation pkg-config file
+
+prefix=C:/Program Files (x86)/ChocolateDoomXboxEdition
+exec_prefix=C:/Program Files (x86)/ChocolateDoomXboxEdition
+libdir=C:/Program Files (x86)/ChocolateDoomXboxEdition/lib
+includedir=C:/Program Files (x86)/ChocolateDoomXboxEdition/include
+
+Name: Opus
+Description: Opus IETF audio codec ( build)
+URL: https://opus-codec.org/
+Version: 1.4-15-gac9f053e
+Requires:
+Conflicts:
+Libs: -LC:/Program Files (x86)/ChocolateDoomXboxEdition/lib -lopus
+Libs.private: 
+Cflags: -IC:/Program Files (x86)/ChocolateDoomXboxEdition/include/opus

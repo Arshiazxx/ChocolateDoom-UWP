@@ -1,0 +1,2 @@
+C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/third_party/SDL2_mixer-build/external/wavpack/CMakeFiles/CheckASM/CMakeFiles/edit_cache.dir
+C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/third_party/SDL2_mixer-build/external/wavpack/CMakeFiles/CheckASM/CMakeFiles/rebuild_cache.dir

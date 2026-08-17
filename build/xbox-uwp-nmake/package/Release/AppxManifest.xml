@@ -1,0 +1,38 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+         xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+         IgnorableNamespaces="uap">
+  <Identity Name="ChocolateDoomXboxEdition"
+            Publisher="CN=ChocolateDoomXbox"
+            Version="1.0.0.0" />
+  <Properties>
+    <DisplayName>Chocolate Doom Xbox Edition</DisplayName>
+    <PublisherDisplayName>Chocolate Doom Xbox Edition</PublisherDisplayName>
+    <Description>Chocolate Doom for Xbox One and Xbox Series X|S Dev Mode.</Description>
+    <Logo>Assets\StoreLogo.png</Logo>
+  </Properties>
+  <Resources>
+    <Resource Language="en-us" />
+  </Resources>
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Xbox"
+                        MinVersion="10.0.18362.0"
+                        MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+  <Applications>
+    <Application Id="App"
+                 Executable="ChocolateDoomXbox.exe"
+                 EntryPoint="SDL2.Core">
+      <uap:VisualElements AppListEntry="default"
+                          DisplayName="Chocolate Doom Xbox Edition"
+                          Description="Chocolate Doom Xbox Edition"
+                          Square44x44Logo="Assets\Square44x44Logo.png"
+                          Square150x150Logo="Assets\Square150x150Logo.png"
+                          BackgroundColor="#080C16">
+        <uap:SplashScreen Image="Assets\SplashScreen.png"
+                          BackgroundColor="#080C16" />
+      </uap:VisualElements>
+    </Application>
+  </Applications>
+</Package>
+

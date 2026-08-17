@@ -1,0 +1,28 @@
+{
+	"InstallScripts" : 
+	[
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/third_party/SDL2-build/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/third_party/SDL2_mixer-build/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/third_party/SDL2_mixer-build/external/ogg/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/third_party/SDL2_mixer-build/external/opus/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/third_party/SDL2_mixer-build/external/opusfile/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/third_party/SDL2_mixer-build/external/libxmp/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/third_party/SDL2_mixer-build/external/libxmp/examples/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/third_party/SDL2_mixer-build/external/libxmp/docs/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/third_party/SDL2_mixer-build/external/wavpack/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/third_party/SDL2_net-build/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/chocolate-doom/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/chocolate-doom/textscreen/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/chocolate-doom/opl/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/chocolate-doom/pcsound/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/chocolate-doom/src/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/chocolate-doom/src/doom/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/chocolate-doom/src/heretic/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/chocolate-doom/src/hexen/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/chocolate-doom/src/strife/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/chocolate-doom/src/setup/cmake_install.cmake",
+		"E:/ChocoDoom UWP/build/xbox-uwp-nmake/chocolate-doom/src/xbox/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

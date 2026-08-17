@@ -1,0 +1,28 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/third_party/SDL2-build/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/third_party/SDL2_mixer-build/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/third_party/SDL2_mixer-build/external/ogg/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/third_party/SDL2_mixer-build/external/opus/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/third_party/SDL2_mixer-build/external/opusfile/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/third_party/SDL2_mixer-build/external/libxmp/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/third_party/SDL2_mixer-build/external/libxmp/examples/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/third_party/SDL2_mixer-build/external/libxmp/docs/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/third_party/SDL2_mixer-build/external/wavpack/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/third_party/SDL2_net-build/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/chocolate-doom/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/chocolate-doom/textscreen/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/chocolate-doom/opl/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/chocolate-doom/pcsound/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/chocolate-doom/src/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/chocolate-doom/src/doom/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/chocolate-doom/src/heretic/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/chocolate-doom/src/hexen/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/chocolate-doom/src/strife/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/chocolate-doom/src/setup/cmake_install.cmake",
+		"C:/Users/hi/Documents/Codex/2026-08-16/referenced-chatgpt-conversation-this-is-an/build/xbox-uwp-vs/chocolate-doom/src/xbox/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

@@ -1,0 +1,2 @@
+E:/ChocoDoom UWP/build/xbox-uwp-nmake/third_party/SDL2_mixer-build/external/wavpack/CMakeFiles/CheckASM/CMakeFiles/edit_cache.dir
+E:/ChocoDoom UWP/build/xbox-uwp-nmake/third_party/SDL2_mixer-build/external/wavpack/CMakeFiles/CheckASM/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,35 @@
+{
+  "version": 6,
+  "cmakeMinimumRequired": { "major": 3, "minor": 21, "patch": 0 },
+  "configurePresets": [
+    {
+      "name": "xbox-desktop",
+      "displayName": "Xbox Edition desktop validation",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "binaryDir": "${sourceDir}/build/xbox-desktop",
+      "cacheVariables": {
+        "XBOX_PORT": "ON",
+        "XBOX_UWP": "OFF",
+        "CMAKE_CONFIGURATION_TYPES": "Debug;Release"
+      }
+    },
+    {
+      "name": "xbox-uwp",
+      "displayName": "Xbox Dev Mode UWP x64",
+      "generator": "Visual Studio 17 2022",
+      "architecture": "x64",
+      "toolchainFile": "${sourceDir}/cmake/XboxUwpToolchain.cmake",
+      "binaryDir": "${sourceDir}/build/xbox-uwp",
+      "cacheVariables": {
+        "XBOX_PORT": "ON",
+        "XBOX_UWP": "ON",
+        "CMAKE_CONFIGURATION_TYPES": "Debug;Release"
+      }
+    }
+  ],
+  "buildPresets": [
+    { "name": "xbox-desktop-release", "configurePreset": "xbox-desktop", "configuration": "Release", "targets": [ "ChocolateDoomXbox" ] },
+    { "name": "xbox-uwp-release", "configurePreset": "xbox-uwp", "configuration": "Release", "targets": [ "ChocolateDoomXbox" ] }
+  ]
+}

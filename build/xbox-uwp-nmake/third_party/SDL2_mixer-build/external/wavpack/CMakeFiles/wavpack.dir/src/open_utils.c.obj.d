@@ -1,0 +1,41 @@
+C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/stdlib.h
+C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/vcruntime.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/sal.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/concurrencysal.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/vadefs.h
+C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_malloc.h
+C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_search.h
+C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/stddef.h
+C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wstdlib.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/limits.h
+C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/string.h
+C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_memory.h
+C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_memcpy_s.h
+C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/errno.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/vcruntime_string.h
+C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wstring.h
+C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/ctype.h
+C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wctype.h
+E:/ChocoDoom UWP/third_party/SDL2_mixer/external/wavpack/src/wavpack_local.h
+E:/ChocoDoom UWP/third_party/SDL2_mixer/external/wavpack/include/wavpack.h
+C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/sys/types.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/stdint.h
+C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/stdio.h
+C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_wstdio.h
+C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/corecrt_stdio_config.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/intrin.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/intrin0.inl.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/setjmp.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/immintrin.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/wmmintrin.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/nmmintrin.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/smmintrin.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/tmmintrin.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/pmmintrin.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/emmintrin.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/xmmintrin.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/mmintrin.h
+C:/Program Files (x86)/Windows Kits/10/include/10.0.26100.0/ucrt/malloc.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/zmmintrin.h
+E:/VS Studio/VC/Tools/MSVC/14.51.36231/include/ammintrin.h
